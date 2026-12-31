@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABOUT — NOIR Independent Publication</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8efa0be35e99e968===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#090909',
+        'on-surface': '#F2F0EB',
+        'on-surface-variant': '#888888',
+        'surface-container': '#151515',
+        'surface-container-high': '#1E1E1E',
+        'primary': '#F2F0EB',
+        'on-primary': '#090909',
+        'secondary': '#888888',
+        'on-secondary': '#090909',
+        'accent': '#A52A2A',
+        'on-accent': '#F2F0EB',
+        'outline': '#2A2A2A',
+        'outline-variant': '#1C1C1C',
+        'error': '#CF4945',
+        'on-error': '#070707',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+        'page-margin-lg': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['96px', { lineHeight: '88px', letterSpacing: '-2.8px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-1.6px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '32px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '50px', letterSpacing: '-1.0px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.9px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '17px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '700ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (pointer: fine) {
+      #noir-cursor { position: fixed; top: 0; left: 0; width: 14px; height: 14px; border: 1px solid #F2F0EB; pointer-events: none; z-index: 9999; transform: translate(-50%, -50%); transition: width 180ms ease, height 180ms ease, border-color 180ms ease; mix-blend-mode: difference; }
+      #noir-cursor.is-active { width: 38px; height: 38px; border-color: #A52A2A; }
+    }
+    @media (pointer: coarse) { #noir-cursor { display: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+
+  <div id="noir-cursor" aria-hidden="true"></div>
+
+  <!-- Shared Navigation Shell -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg h-16 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="font-display text-headline-md text-on-surface tracking-tight uppercase" data-design-text-token="headline-md">NOIR</a>
+
+      <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary">
+        <a href="../home/Home.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface uppercase transition-colors duration-state-change" data-design-text-token="label-md">Home</a>
+        <a href="../discover/Discover.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface uppercase transition-colors duration-state-change" data-design-text-token="label-md">Discover</a>
+        <a href="../article-detail/ArticleDetail.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface uppercase transition-colors duration-state-change" data-design-text-token="label-md">Editorial</a>
+        <a href="../about/About.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface uppercase border-b border-accent pb-gutter-xs" data-design-text-token="label-md">About</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../search/Search.html" aria-label="Search archive" class="inline-flex items-center justify-center w-10 h-10 bg-transparent text-on-surface border border-transparent hover:border-outline">
+          <span class="material-symbols-outlined text-title-md">search</span>
+        </a>
+        <button id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="editorial-drawer" class="inline-flex items-center justify-center w-10 h-10 bg-transparent text-on-surface border border-transparent hover:border-outline">
+          <span class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Editorial Menu Drawer -->
+  <div id="editorial-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-page-margin lg:p-page-margin-lg">
+    <div class="flex items-center justify-between border-b border-outline pb-gutter-md">
+      <span class="font-mono text-mono-sm text-on-surface-variant uppercase">NOIR — INDEX</span>
+      <button id="menu-close" type="button" aria-label="Close menu" class="inline-flex items-center justify-center w-10 h-10 border border-outline text-on-surface hover:bg-surface-container">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-gutter-md my-auto" aria-label="Full Menu">
+      <a href="../home/Home.html" class="font-display text-display-md-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant">01. Home</a>
+      <a href="../discover/Discover.html" class="font-display text-display-md-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant">02. Discover Archive</a>
+      <a href="../article-detail/ArticleDetail.html" class="font-display text-display-md-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant">03. Feature Essay</a>
+      <a href="../about/About.html" class="font-display text-display-md-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant">04. About &amp; Manifesto</a>
+      <a href="../search/Search.html" class="font-display text-display-md-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant">05. Search</a>
+    </nav>
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline pt-gutter-md">
+      <span class="font-mono text-mono-sm text-on-surface-variant">PARIS / BERLIN / TOKYO</span>
+      <span class="font-mono text-mono-sm text-on-surface-variant">ISSUE 14 — AUTUMN / WINTER</span>
+    </div>
+  </div>
+
+  <main class="min-h-screen">
+    <!-- OVERSIZED NOIR TYPOGRAPHY & MANIFESTO HEADLINE -->
+    <section class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg pt-section-md pb-section-lg border-b border-outline">
+      <div class="flex items-center justify-between mb-gutter-xl">
+        <span class="inline-block bg-accent text-on-accent px-gutter-sm py-gutter-xs font-label text-label-md uppercase">Manifesto</span>
+        <span class="font-mono text-mono-sm text-on-surface-variant uppercase">EST. 2019 — PARIS</span>
+      </div>
+
+      <div class="font-display text-display-xl-mobile md:text-display-xl text-on-surface uppercase tracking-tight mb-gutter-lg" aria-hidden="true">NOIR</div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pt-gutter-xl border-t border-outline">
+        <div class="lg:col-span-8">
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase text-balance" data-design-text-token="display-lg">
+            We document what others overlook.
+          </h1>
+        </div>
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Founded in Paris as an independent quarterly print journal, NOIR exists outside commercial advertising cycles. We commission unhurried visual essays on underground fashion, experimental photography, and nocturnal cultural movements.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LARGE ATMOSPHERIC PHOTOGRAPHY -->
+    <section class="w-full border-b border-outline bg-surface-container">
+      <div class="aspect-[16/9] max-h-[75vh] w-full overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcKeVY_ZSbvQPF05OB0CdpMwxkrOdSVc1WLDm5JNAg1Ox_0ZTEcq9GbVUEHV82-UQIb-JYNt3HRwnsoUlmUOEXkl07C8Ogg7giK3xtCV2swLylcW8z6jQ9yP3WI-ATuHpaa620HZ5Q0tQ8NDQB4aRbqIcijrrGYxKBtcZJZwYR7xqGvGUYDFF3Pf4ADgkqTW6CkZECOuazLqWJPb7EZqCUfLZnNyd2NOQAOvIZzP6dmBWYvBfgbl_8DXdDG9l-" alt="Darkroom and editorial studio desk with silver gelatin contact sheets" class="w-full h-full object-cover" data-stitch-original-src="2c782e9322d2b2e7===../../images/about_darkroom_studio.jpg">
+      </div>
+    </section>
+
+    <!-- OUR PHILOSOPHY -->
+    <section class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-lg border-b border-outline grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+      <div class="lg:col-span-4">
+        <span class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant uppercase mb-gutter-sm"><span class="w-1.5 h-1.5 bg-accent inline-block" aria-hidden="true"></span>Our Philosophy</span>
+        <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase" data-design-text-token="display-md">Editorial Discipline</h2>
+      </div>
+      <div class="lg:col-span-8 flex flex-col border-t border-outline">
+        <div class="py-gutter-xl border-b border-outline grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+          <h3 class="md:col-span-4 font-headline text-headline-sm text-on-surface uppercase">Independence</h3>
+          <p class="md:col-span-8 font-body text-body-md text-on-surface-variant text-pretty">No sponsored lookbooks, no algorithmic trend reports. Every subject enters our pages because of artistic conviction and material craft.</p>
+        </div>
+        <div class="py-gutter-xl border-b border-outline grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+          <h3 class="md:col-span-4 font-headline text-headline-sm text-on-surface uppercase">Analog Rigor</h3>
+          <p class="md:col-span-8 font-body text-body-md text-on-surface-variant text-pretty">Our photographic commissions favor silver gelatin darkrooms, large-format film, and natural nocturnal light over synthetic retouching.</p>
+        </div>
+        <div class="py-gutter-xl border-b border-outline grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+          <h3 class="md:col-span-4 font-headline text-headline-sm text-on-surface uppercase">Cultural Memory</h3>
+          <p class="md:col-span-8 font-body text-body-md text-on-surface-variant text-pretty">Each issue is archived in both linen-bound print and permanent digital editions for designers, curators, and students.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVE CONTRIBUTORS -->
+    <section class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-lg border-b border-outline">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-section-sm">
+        <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase" data-design-text-token="display-md">Creative Contributors</h2>
+        <span class="font-mono text-mono-sm text-on-surface-variant uppercase">EDITORIAL BOARD — ISSUE 14</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Klara Lindqvist</h3>
+            <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Paris</p>
+          </header>
+          <div class="aspect-[3/4] w-full bg-surface-container-high overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHZcAwVGqKDKxoiTbKsR82jck1sOMzehnV_XPzopKvSdRbDLVvG9hvtw-bhnqPyaXwPLdKxQ_RAL2byGDbRysOHAav2PhQgDZSfWayI6rHqQBWsee8CQrnOiIEv0ZeoZAyE7fegKdDQfntFoJqrpfYrDDa6jctfPsy89TTtQ1yoyp_5cVOMXo7VaHA8teD1ZeMpQ9BxaQCJXbBCWx_opc6qSOVe-MmywtSE6o47KndhJJIyD_vmNwVjh_EzNnip6U" alt="Portrait of Klara Lindqvist" class="w-full h-full object-cover" data-stitch-original-src="10d6f7ec8eace4f0===../../images/contributor_portrait_1.jpg">
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Editor-in-Chief. Directs long-form fashion criticism and archival print monographs.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Sora Takahashi</h3>
+            <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Tokyo</p>
+          </header>
+          <div class="aspect-[3/4] w-full bg-surface-container-high overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnACCthgyDx-Ucb8kReoJg9W0RbvPuibVw3DtK4J6pR8a-zkpbue981GDxPjxjkWxz4iTfTH-y0SFyrw-gi112oGqjnub-70yVVmVT6DYc2X0G5to3ibN1f17IkNLA-hMR0xGLyLDB8qzHdgXRsySYRbskOZkfE_ZavOLV_p0hev46N5JXFTMWP6KDqwNJcsksSK9UYIjibFZAA3BSXsJqRCtgSJVvHxO1VM9vo3TcW3c8sSN4zNDv43ZzwsFlhbo" alt="Portrait of Sora Takahashi" class="w-full h-full object-cover" data-stitch-original-src="2cbf16289b9be86f===../../images/contributor_portrait_2.jpg">
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Director of Photography. Specializes in medium-format nocturnal portraiture and silver gelatin printing.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Mateo Ruiz</h3>
+            <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Berlin</p>
+          </header>
+          <div class="aspect-[3/4] w-full bg-surface-container-high overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIY-HclWK5lnjfRWn7bdT7dDfUcTq_nwhvVH5XgHRusNerIQsGy7-fJzrzqPlGL70W_G9zLAW4jjeHCBlR16fmDfYeuxbh483iA1X4iu7pYgYRfT1Jq9gJtvfVIkG_dRzdL0VaXJFrTVnLKcs8bN46o9lAixwfRp17iG1MZ-5jfu-hd61nqDPazK9YbQFDZkmb6UGan6ngIElkiPn3FEtKU-7PN84Jy0RBmpzr-atSqkvcedpT4amD1LQ1P7_ZQcg" alt="Portrait of Mateo Ruiz" class="w-full h-full object-cover" data-stitch-original-src="780043d56aed88a1===../../images/contributor_portrait_3.jpg">
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Senior Art Critic. Covers spatial installations, sound art, and subterranean performance spaces.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT INFORMATION -->
+    <section class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-4">
+        <span class="font-label text-label-md text-on-surface-variant uppercase block mb-gutter-sm">Contact</span>
+        <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase">Editorial Desk</h2>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm border-t border-outline pt-gutter-md">
+        <span class="font-mono text-mono-sm text-on-surface-variant uppercase">Submissions &amp; Press</span>
+        <a href="mailto:editorial@noir-journal.org" class="font-body text-body-lg text-on-surface hover:text-on-surface-variant">editorial@noir-journal.org</a>
+        <a href="mailto:archive@noir-journal.org" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">archive@noir-journal.org</a>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm border-t border-outline pt-gutter-md">
+        <span class="font-mono text-mono-sm text-on-surface-variant uppercase">Studios</span>
+        <p class="font-body text-body-md text-on-surface">14 Rue de Belleville, 75020 Paris</p>
+        <p class="font-body text-body-md text-on-surface-variant">Torstraße 112, 10119 Berlin</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Minimal Footer -->
+  <footer class="bg-surface border-t border-outline">
+    <div class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+      <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+        <span class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase">NOIR</span>
+        <p class="font-body text-body-sm text-on-surface-variant max-w-sm">Independent publication dedicated to underground fashion, contemporary culture, experimental photography, and emerging artists.</p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface-variant uppercase">Index</span>
+        <a href="../home/Home.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Home</a>
+        <a href="../discover/Discover.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Discover Archive</a>
+        <a href="../about/About.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">About &amp; Manifesto</a>
+        <a href="../search/Search.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Search</a>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface-variant uppercase">Social</span>
+        <div class="flex flex-wrap gap-gutter-lg">
+          <a href="#instagram" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">Instagram</a>
+          <a href="#arena" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">Are.na</a>
+          <a href="#vimeo" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">Vimeo</a>
+          <a href="#x" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">X</a>
+        </div>
+        <span class="font-mono text-label-sm text-on-surface-variant pt-gutter-md tabular-nums">© 2026 NOIR PUBLICATION — ALL RIGHTS RESERVED</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var drawer = document.getElementById('editorial-drawer');
+      var toggle = document.getElementById('menu-toggle');
+      var closeBtn = document.getElementById('menu-close');
+      if (toggle && drawer && closeBtn) {
+        toggle.addEventListener('click', function () { drawer.hidden = false; toggle.setAttribute('aria-expanded', 'true'); });
+        closeBtn.addEventListener('click', function () { drawer.hidden = true; toggle.setAttribute('aria-expanded', 'false'); });
+      }
+      var cursor = document.getElementById('noir-cursor');
+      if (cursor && window.matchMedia('(pointer: fine)').matches) {
+        document.addEventListener('mousemove', function (e) { cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px'; });
+        document.querySelectorAll('a, button').forEach(function (el) {
+          el.addEventListener('mouseenter', function () { cursor.classList.add('is-active'); });
+          el.addEventListener('mouseleave', function () { cursor.classList.remove('is-active'); });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

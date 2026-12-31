@@ -1,0 +1,6 @@
+{
+  "name": "NOIR",
+  "description": "Independent fashion and contemporary culture editorial magazine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

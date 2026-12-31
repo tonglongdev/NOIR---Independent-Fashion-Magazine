@@ -1,0 +1,442 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIR — Independent Fashion &amp; Culture Magazine</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8efa0be35e99e968===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#090909',
+        'on-surface': '#F2F0EB',
+        'on-surface-variant': '#888888',
+        'surface-container': '#151515',
+        'surface-container-high': '#1E1E1E',
+        'primary': '#F2F0EB',
+        'on-primary': '#090909',
+        'secondary': '#888888',
+        'on-secondary': '#090909',
+        'accent': '#A52A2A',
+        'on-accent': '#F2F0EB',
+        'outline': '#2A2A2A',
+        'outline-variant': '#1C1C1C',
+        'error': '#CF4945',
+        'on-error': '#070707',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+        'page-margin-lg': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['96px', { lineHeight: '88px', letterSpacing: '-2.8px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-1.6px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '32px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '50px', letterSpacing: '-1.0px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.9px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '17px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '700ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .reveal-item { opacity: 1; transform: translateY(0); transition: opacity 600ms cubic-bezier(0.2, 0, 0, 1), transform 600ms cubic-bezier(0.2, 0, 0, 1); }
+    .reveal-item.is-visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item { opacity: 1; transform: none; transition: none; }
+    }
+    @media (pointer: fine) {
+      #noir-cursor { position: fixed; top: 0; left: 0; width: 14px; height: 14px; border: 1px solid #F2F0EB; pointer-events: none; z-index: 9999; transform: translate(-50%, -50%); transition: width 180ms ease, height 180ms ease, border-color 180ms ease; mix-blend-mode: difference; }
+      #noir-cursor.is-active { width: 38px; height: 38px; border-color: #A52A2A; }
+    }
+    @media (pointer: coarse) { #noir-cursor { display: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+
+  <div id="noir-cursor" aria-hidden="true"></div>
+
+  <!-- Shared Navigation Shell -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg h-16 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="font-display text-headline-md text-on-surface tracking-tight uppercase" data-design-text-token="headline-md">NOIR</a>
+
+      <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary">
+        <a href="../home/Home.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface uppercase border-b border-accent pb-gutter-xs" data-design-text-token="label-md">Home</a>
+        <a href="../discover/Discover.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface uppercase transition-colors duration-state-change" data-design-text-token="label-md">Discover</a>
+        <a href="../article-detail/ArticleDetail.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface uppercase transition-colors duration-state-change" data-design-text-token="label-md">Editorial</a>
+        <a href="../about/About.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface uppercase transition-colors duration-state-change" data-design-text-token="label-md">About</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../search/Search.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Search archive" class="inline-flex items-center justify-center w-10 h-10 bg-transparent text-on-surface border border-transparent transition-colors duration-state-change ease-state-change hover:border-outline focus-visible:outline focus-visible:outline-1 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-md">search</span>
+        </a>
+        <button id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="editorial-drawer" class="inline-flex items-center justify-center w-10 h-10 bg-transparent text-on-surface border border-transparent transition-colors duration-state-change ease-state-change hover:border-outline focus-visible:outline focus-visible:outline-1 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Editorial Menu Drawer -->
+  <div id="editorial-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-page-margin lg:p-page-margin-lg">
+    <div class="flex items-center justify-between border-b border-outline pb-gutter-md">
+      <span class="font-mono text-mono-sm text-on-surface-variant uppercase" data-design-text-token="mono-sm">NOIR — INDEX</span>
+      <button id="menu-close" type="button" aria-label="Close menu" class="inline-flex items-center justify-center w-10 h-10 border border-outline text-on-surface hover:bg-surface-container">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-gutter-md my-auto" aria-label="Full Menu">
+      <a href="../home/Home.html" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant transition-colors" data-design-text-token="display-lg">01. Home</a>
+      <a href="../discover/Discover.html" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant transition-colors" data-design-text-token="display-lg">02. Discover Archive</a>
+      <a href="../article-detail/ArticleDetail.html" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant transition-colors" data-design-text-token="display-lg">03. Feature Essay</a>
+      <a href="../about/About.html" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant transition-colors" data-design-text-token="display-lg">04. About &amp; Manifesto</a>
+      <a href="../search/Search.html" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-on-surface-variant transition-colors" data-design-text-token="display-lg">05. Search</a>
+    </nav>
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline pt-gutter-md">
+      <span class="font-mono text-mono-sm text-on-surface-variant">PARIS / BERLIN / TOKYO</span>
+      <span class="font-mono text-mono-sm text-on-surface-variant">ISSUE 14 — AUTUMN / WINTER</span>
+    </div>
+  </div>
+
+  <main class="min-h-screen">
+    <!-- SECTION 1: FULL-SCREEN EDITORIAL HERO -->
+    <section class="relative min-h-[88vh] w-full overflow-hidden border-b border-outline flex items-end">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBT-kwVVYVA0Ki8yovHhWY_XAF50d56uOup5Ujnu5eLilz8wAjovrPjhBwEbAa6-z7fOggZooANbmGbx_JG97O9H_Ma48D6OBTx8eCOPEuMs7yPujEYRzC5d2xhuulQjDU4E0i7A9MvJin48mJpKxLZ8vAMFhL9NrMaf3mUw_3cKQDy9X9aJTVqiMCc9fUrue_DNiM7aR8ybOrnQcHrqbXATzjJdFLL_6HSi98gOGLzeHDHYSOwmrzfLwOPqGAjUsKpEQ" alt="Avant-garde fashion editorial figure in structured black wool coat in a rain-slicked concrete alley at night" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="461c1ede656bc575===../../images/hero_underground_fashion.jpg">
+      <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/65 to-surface/20" aria-hidden="true"></div>
+
+      <div class="relative z-10 w-full max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-md lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+        <div class="lg:col-span-9 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <span class="inline-block bg-accent text-on-accent px-gutter-sm py-gutter-xs font-label text-label-md uppercase" data-design-text-token="label-md">Issue 14</span>
+            <span class="font-mono text-mono-sm text-on-surface uppercase tabular-nums" data-design-text-token="mono-sm">Autumn / Winter 2026</span>
+          </div>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface uppercase text-balance" data-design-text-token="display-xl">Beyond The Ordinary.</h1>
+        </div>
+        <div class="lg:col-span-3 flex flex-col gap-gutter-md lg:pb-gutter-sm">
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            An independent monograph on underground fashion, experimental photography, and nocturnal urban culture.
+          </p>
+          <div>
+            <a href="../article-detail/ArticleDetail.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm bg-transparent text-on-surface border-b border-primary pb-gutter-xs uppercase transition-colors duration-state-change ease-state-change hover:border-accent">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Read Cover Essay</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FEATURED STORY WITH OVERSIZED OVERLAPPING TYPOGRAPHY -->
+    <section class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-lg border-b border-outline reveal-item">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md mb-section-sm">
+        <span class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">
+          <span class="w-1.5 h-1.5 bg-accent inline-block" aria-hidden="true"></span>Featured Monograph
+        </span>
+        <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">19.11.2026</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 lg:col-start-1 relative z-10 flex flex-col gap-gutter-lg">
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase lg:-mr-24 text-balance" data-design-text-token="display-lg">
+            Architectures of Draped Silence
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Inside the subterranean ateliers of Paris and Tokyo where raw selvedge, unbleached linen, and oxidized hardware reject seasonal nostalgia in favor of permanence.
+          </p>
+          <div class="flex items-center justify-between border-t border-outline pt-gutter-md max-w-md">
+            <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">By Klara Lindqvist</span>
+            <a href="../article-detail/ArticleDetail.html" class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface uppercase border-b border-outline pb-gutter-xs hover:border-accent transition-colors" data-design-text-token="label-md">
+              <span>Explore Story</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 lg:col-start-7">
+          <a href="../article-detail/ArticleDetail.html" class="group block aspect-[3/4] w-full bg-surface-container overflow-hidden border border-outline">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6-y2eCBP-gTS1hKM10_Jd8_44JJQy853rn6L1bYtIKn1Y0oQSR4UzA7y4VvnPUd-QeXy77mJbv9mxCQL5RQb9mVHBaSa1pQAi6WLe-AIQ9Aqj8_VxQ5UoGL1TdKP3hCOTz_-KAaosYmv1cH3aeeOWXg8rwlZ8ruuU9VqljvpOUYh23WrfnrVpM7NZ1QShP0oMskhDTUhgwSLJBwPDR8PDyZjtzbqjE4yYX1wH-QoMPtBcKoCr1VRBJQQXI-JQYWFCirzgrA" alt="Sculptural dark couture silhouette in raw draped charcoal linen" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="8aad665f830f16bb===../../images/featured_atelier_silhouette.jpg">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: LATEST STORIES IN ASYMMETRIC MAGAZINE GRID -->
+    <section class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-lg border-b border-outline reveal-item">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-section-sm">
+        <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase" data-design-text-token="display-md">Latest Dispatches</h2>
+        <a href="../discover/Discover.html" class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant hover:text-on-surface uppercase border-b border-outline pb-gutter-xs transition-colors" data-design-text-token="label-md">
+          <span>View Full Archive</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Story 1: Tall 3:4 Portrait spanning 5 cols -->
+        <a href="../article-detail/ArticleDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group md:col-span-5 border-t border-outline pt-gutter-md flex flex-col gap-gutter-md">
+          <div class="aspect-[3/4] w-full bg-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0wrPz8FIu4DCZi8UgbBnFXt7NsGLxvTzzAWVBd7kNXqJKWKLqqEG-_mQm3NREg-eSAaC-VfStOGSQNJl9q7HRppApO9Br9KWDZCCwRy8xAu1c84RLivvxbA5Zqh-5-ijWPxVA5y3rLQlPRx9zC2sFGPwuNPYRwDthDrHtRqeCirGdZPZUC6wto-jXlA-jftYuPCh5b9oKTzx4dCRJpJiT0K0Lz3Ac-G0e1QMjyd6jwvECWiHwYdwEdcHJPA" alt="Black and white silver gelatin portrait of an androgynous model" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="88ec7e9b9161df36===../../images/story_tokyo_silver.jpg">
+          </div>
+          <header class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md"><span class="w-1.5 h-1.5 bg-accent inline-block" aria-hidden="true"></span>Photography</span>
+              <span class="font-mono text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">14.11.2026</span>
+            </div>
+            <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface group-hover:text-on-surface-variant transition-colors duration-state-change" data-design-text-token="headline-lg">Nocturnal Studies in Silver Gelatin</h3>
+          </header>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">By Sora Takahashi — Tokyo</p>
+        </a>
+
+        <!-- Story 2 & 3 stacked asymmetrically on right 7 cols -->
+        <div class="md:col-span-7 flex flex-col gap-section-sm">
+          <a href="../article-detail/ArticleDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group border-t border-outline pt-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg items-start">
+            <div class="sm:col-span-7 aspect-[4/3] w-full bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjR2poKiQU-XO_HHOD9__9-4oSAVy6uV69-Q1RHrCMayN5ZAZ4_qDJNghrnuTwzOK8-mOQd3ZgmKi7F2Tc1U_B2J5F36lffz7Or4o-7n2clfW4JOvRezMhyErrUlgzReYEPNAmqyvL-CRUiujTXWCEwadNR4RBEMKyFZf9dfpbu_RxxeozS2X3eMrY7UVlILJcT1rtwJoTShfmpBvaprtsTYUlGtXu5BotKii9NJzAQj7PHBG8rgpozPGAcg" alt="Performance artist in billowing dark silk inside a brutalist concrete hall" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="9696c74ef9a1a60d===../../images/story_concrete_silk.jpg">
+            </div>
+            <div class="sm:col-span-5 flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md"><span class="w-1.5 h-1.5 bg-accent inline-block" aria-hidden="true"></span>Culture</span>
+                <span class="font-mono text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">08.11.2026</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface group-hover:text-on-surface-variant transition-colors duration-state-change" data-design-text-token="headline-md">Concrete &amp; Silk: Brutalism in Motion</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">Choreographers reclaiming abandoned transit halls across Berlin.</p>
+              <span class="font-body text-body-sm text-on-surface-variant pt-gutter-xs" data-design-text-token="body-sm">By Elena Vance</span>
+            </div>
+          </a>
+
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg">
+            <a href="../article-detail/ArticleDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group sm:col-span-7 border-t border-outline pt-gutter-md flex flex-col gap-gutter-md">
+              <div class="aspect-[16/9] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbM2cZxAdBD2HSrPfWB4ggsdbMcj1_h0GZLJXWGt-FxFL-38IzbdslmSbSNyw6xzrdjJb7M8rFS-UtiCMnxdzB4LzdCH3deQaiDWvV4YWQkX8fpfNDDTieIr4KJGsdA0eHEkQ2FCRLzjsdTK6BzFtbQ415x2Z7fXgQsabMvRoeGWB0suqVAPDVNgSQ2ZEZ-qwAqOqnP-Weiq8munYtd2XCugEGBO4grTQUl4wsD6wla0UCkQGrW-RJojEq" alt="Underground street culture fashion editorial shot at night" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="c303644b960b5572===../../images/story_night_shift.jpg">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md"><span class="w-1.5 h-1.5 bg-accent inline-block" aria-hidden="true"></span>Fashion</span>
+                  <span class="font-mono text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">02.11.2026</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface group-hover:text-on-surface-variant transition-colors" data-design-text-token="headline-sm">3:00 AM Outerwear: Berlin Underground</h3>
+              </header>
+            </a>
+
+            <a href="../article-detail/ArticleDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group sm:col-span-5 border-t border-outline pt-gutter-md flex flex-col gap-gutter-md">
+              <div class="aspect-square w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKdDhN77O3Omq-g5umGYTu4y7pP2GD5SJ0GAa4XL0ZvtVgE25sdJIdSi-BhsJEyQLOIj-y5yGjcv48VF4QUfxNVzxuNah3p6GZLCY68X0vUohcZqJGuXj9UEGouegyieLeevkXZuoYjBa8ofESCtzxqHSy7hutfWHMVxND36alzAmq_219_jF2z4mDVDpuRMGvMLB1PVfOc9aKspkHOQpwNTykrY8GXaqHLUlAlCiU3iZ6Ws-NQ8b93vAGZQP10BA" alt="Charred wood and ceramic monolith installation in a dark gallery" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="b6bca335ceccdbad===../../images/story_ceramic_monolith.jpg">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md"><span class="w-1.5 h-1.5 bg-accent inline-block" aria-hidden="true"></span>Art</span>
+                  <span class="font-mono text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">27.10.2026</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface group-hover:text-on-surface-variant transition-colors" data-design-text-token="headline-sm">Charred Monoliths</h3>
+              </header>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: EDITORIAL CATEGORY INDEX -->
+    <section class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-lg border-b border-outline reveal-item">
+      <div class="mb-section-sm">
+        <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Departments</span>
+      </div>
+      <div class="flex flex-col border-t border-outline">
+        <a href="../discover/Discover.html?cat=fashion" class="group flex items-baseline justify-between gap-gutter-md py-gutter-lg border-b border-outline hover:bg-surface-container px-gutter-sm transition-colors duration-state-change">
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase group-hover:translate-x-2 transition-transform duration-state-change" data-design-text-token="display-lg">Fashion</span>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">42 ESSAYS</span>
+        </a>
+        <a href="../discover/Discover.html?cat=culture" class="group flex items-baseline justify-between gap-gutter-md py-gutter-lg border-b border-outline hover:bg-surface-container px-gutter-sm transition-colors duration-state-change">
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase group-hover:translate-x-2 transition-transform duration-state-change" data-design-text-token="display-lg">Culture</span>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">31 ESSAYS</span>
+        </a>
+        <a href="../discover/Discover.html?cat=art" class="group flex items-baseline justify-between gap-gutter-md py-gutter-lg border-b border-outline hover:bg-surface-container px-gutter-sm transition-colors duration-state-change">
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase group-hover:translate-x-2 transition-transform duration-state-change" data-design-text-token="display-lg">Art</span>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">28 ESSAYS</span>
+        </a>
+        <a href="../discover/Discover.html?cat=photography" class="group flex items-baseline justify-between gap-gutter-md py-gutter-lg border-b border-outline hover:bg-surface-container px-gutter-sm transition-colors duration-state-change">
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase group-hover:translate-x-2 transition-transform duration-state-change min-w-0" data-design-text-token="display-lg">Photography</span>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">54 PORTFOLIOS</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 5: LARGE NEWSLETTER SUBSCRIPTION -->
+    <section class="bg-surface-container border-b border-outline reveal-item">
+      <div class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-sm font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">
+            <span class="w-1.5 h-1.5 bg-accent inline-block" aria-hidden="true"></span>Print &amp; Digital Dispatch
+          </span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase text-balance" data-design-text-token="display-lg">
+            Receive the Unseen.
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+            Quarterly print editions, private gallery previews, and unredacted photographic essays delivered without noise.
+          </p>
+        </div>
+
+        <form id="newsletter-form" class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Email Address</span>
+            <input id="newsletter-email" type="email" required placeholder="reader@noir-journal.org" class="w-full bg-transparent border-0 border-b border-outline px-0 py-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-0">
+          </label>
+          <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center bg-primary text-on-primary px-gutter-xl py-gutter-md uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-accent hover:text-on-accent focus-visible:outline focus-visible:outline-1 focus-visible:outline-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Subscribe</span>
+            </button>
+            <span id="newsletter-status" class="font-mono text-mono-sm text-on-surface-variant" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Minimal Footer -->
+  <footer class="bg-surface border-t border-outline">
+    <div class="max-w-[1440px] mx-auto px-page-margin lg:px-page-margin-lg py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+      <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+        <span class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">NOIR</span>
+        <p class="font-body text-body-sm text-on-surface-variant max-w-sm" data-design-text-token="body-sm">
+          Independent publication dedicated to underground fashion, contemporary culture, experimental photography, and emerging artists.
+        </p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Index</span>
+        <a href="../home/Home.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Home</a>
+        <a href="../discover/Discover.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Discover Archive</a>
+        <a href="../about/About.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">About &amp; Manifesto</a>
+        <a href="../search/Search.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Search</a>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Social</span>
+        <div class="flex flex-wrap gap-gutter-lg">
+          <a href="#instagram" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">Instagram</a>
+          <a href="#arena" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">Are.na</a>
+          <a href="#vimeo" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">Vimeo</a>
+          <a href="#x" class="font-mono text-mono-sm text-on-surface hover:text-on-surface-variant uppercase">X</a>
+        </div>
+        <span class="font-mono text-label-sm text-on-surface-variant pt-gutter-md tabular-nums">© 2026 NOIR PUBLICATION — ALL RIGHTS RESERVED</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var drawer = document.getElementById('editorial-drawer');
+      var toggle = document.getElementById('menu-toggle');
+      var closeBtn = document.getElementById('menu-close');
+      if (toggle && drawer && closeBtn) {
+        toggle.addEventListener('click', function () {
+          drawer.hidden = false;
+          toggle.setAttribute('aria-expanded', 'true');
+        });
+        closeBtn.addEventListener('click', function () {
+          drawer.hidden = true;
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      }
+
+      var form = document.getElementById('newsletter-form');
+      var status = document.getElementById('newsletter-status');
+      var emailInput = document.getElementById('newsletter-email');
+      if (form && status && emailInput) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.textContent = 'CONFIRMED — ' + emailInput.value.trim().toUpperCase();
+          emailInput.value = '';
+        });
+      }
+
+      var reveals = document.querySelectorAll('.reveal-item');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach(function (el) { io.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      var cursor = document.getElementById('noir-cursor');
+      if (cursor && window.matchMedia('(pointer: fine)').matches) {
+        document.addEventListener('mousemove', function (e) {
+          cursor.style.left = e.clientX + 'px';
+          cursor.style.top = e.clientY + 'px';
+        });
+        document.querySelectorAll('a, button').forEach(function (el) {
+          el.addEventListener('mouseenter', function () { cursor.classList.add('is-active'); });
+          el.addEventListener('mouseleave', function () { cursor.classList.remove('is-active'); });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

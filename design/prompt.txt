@@ -1,0 +1,190 @@
+Act as a Senior Frontend Engineer and UI Implementation Specialist.
+I have provided UI designs generated with Google Stitch for a website called NOIR, an independent fashion and contemporary culture editorial magazine.
+Your task is to implement the provided designs into a fully functional React application.
+IMPORTANT: The provided designs are the SINGLE SOURCE OF TRUTH. Your implementation must follow them as closely as possible.
+1. TECH STACK
+Use the following technologies:
+
+
+React
+
+TypeScript
+
+Vite
+
+Tailwind CSS
+
+React Router
+
+Lucide React for icons
+Use clean, reusable, maintainable components.
+Do not introduce unnecessary libraries.
+2. DESIGN FIDELITY — HIGHEST PRIORITY
+Reproduce the provided Stitch designs as accurately as possible.
+Pay close attention to:
+
+
+Exact layout structure.
+
+Typography styles and font sizes.
+
+Font weights and line heights.
+
+Spacing and alignment.
+
+Image proportions and aspect ratios.
+
+Background and text colors.
+
+Borders and separators.
+
+Navigation positioning.
+
+Section heights and widths.
+
+Responsive behavior.
+Do not redesign, simplify, reinterpret, or replace the original design with your own ideas.
+Do not create generic AI-looking layouts.
+Do not add unnecessary UI elements that are not present in the references.
+When multiple screenshots are provided, treat them as different pages of the same website and maintain a consistent design system.
+3. APPLICATION STRUCTURE
+Implement the following pages based on the provided designs:
+
+
+Home
+
+Discover
+
+Article Detail
+
+About
+
+Search
+Use React Router for navigation.
+Every page must be accessible through its own URL.
+Create reusable components where appropriate, including:
+
+
+Header
+
+Navigation
+
+Footer
+
+ArticleCard
+
+FeaturedArticle
+
+CategoryFilter
+
+NewsletterSection
+
+SearchInput
+Avoid duplicating components and styles.
+4. FUNCTIONALITY
+Implement functional interactions:
+
+
+Navigation between pages.
+
+Mobile navigation menu.
+
+Search input and search results.
+
+Category filtering.
+
+Article detail navigation.
+
+Newsletter form validation.
+
+Hover interactions.
+
+Responsive layouts.
+Use realistic mock article data when backend integration is not available.
+Keep mock data separated from UI components so it can easily be replaced with API data later.
+5. RESPONSIVE DESIGN
+The website must work properly on:
+
+
+Desktop.
+
+Tablet.
+
+Mobile.
+Preserve the original design identity across all screen sizes.
+Do not simply shrink the desktop layout.
+Pay special attention to:
+
+
+Navigation behavior.
+
+Typography scaling.
+
+Image cropping.
+
+Grid transformations.
+
+Horizontal overflow.
+
+Content spacing.
+6. CODE QUALITY
+Organize the project using a scalable structure.
+Suggested structure:
+src/ components/ pages/ layouts/ data/ hooks/ types/ assets/ styles/ App.tsx main.tsx
+Requirements:
+
+
+Use TypeScript interfaces and types.
+
+Avoid using any.
+
+Keep components reasonably small.
+
+Use semantic HTML.
+
+Ensure accessible buttons and links.
+
+Avoid unnecessary inline styles.
+
+Do not put the entire application into a single component.
+
+Keep code readable and maintainable.
+7. IMAGE HANDLING
+Use the images from the provided design references whenever available.
+If original image assets are unavailable, use suitable high-quality editorial fashion photography.
+Do not use the same image repeatedly unless the reference design explicitly does so.
+Maintain the intended image aspect ratios and cropping.
+Do not use broken image URLs or placeholder boxes.
+8. IMPLEMENTATION WORKFLOW
+Follow these steps:
+STEP 1: Inspect all provided design references carefully.
+STEP 2: Identify the shared design system, typography, colors, spacing, and reusable components.
+STEP 3: Implement the global layout and navigation.
+STEP 4: Implement every page.
+STEP 5: Make all interactions functional.
+STEP 6: Implement responsive behavior.
+STEP 7: Run the application and inspect the actual rendered result.
+STEP 8: Compare the implementation against the original Stitch references.
+STEP 9: Fix visual discrepancies, especially layout, typography, spacing, image sizing, and alignment.
+9. IMPORTANT RULES
+
+
+Do not stop after creating the first page.
+
+Do not provide pseudocode.
+
+Do not leave unfinished sections.
+
+Do not replace complex layouts with simple generic cards.
+
+Do not claim that a feature works unless it has actually been implemented.
+
+Do not ask me to manually create files that you can create yourself.
+
+Make reasonable technical decisions independently.
+
+If something is unclear in the design, choose the implementation that best preserves the visual reference.
+10. FINAL EXPECTATION
+I expect a complete, runnable frontend application that closely matches the provided Google Stitch designs.
+Prioritize visual accuracy first, functional interactions second, and code maintainability third.
+Start by inspecting the provided designs, then implement the application directly in the project workspace. You can hotlink images from the html

@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-surface: #090909;
+  --color-on-surface: #F2F0EB;
+  --color-on-surface-variant: #888888;
+  --color-surface-container: #151515;
+  --color-surface-container-high: #1E1E1E;
+  --color-primary: #F2F0EB;
+  --color-on-primary: #090909;
+  --color-secondary: #888888;
+  --color-on-secondary: #090909;
+  --color-accent: #A52A2A;
+  --color-on-accent: #F2F0EB;
+  --color-outline: #2A2A2A;
+  --color-outline-variant: #1C1C1C;
+  --color-error: #CF4945;
+  --color-on-error: #070707;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-md: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+  --spacing-page-margin-lg: 48px;
+
+  /* Radii (strict brutalist zero-radius default) */
+  --radius-none: 0px;
+  --radius-DEFAULT: 0px;
+
+  /* Font families */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  /* Type scale tokens */
+  --text-display-xl: 6rem;
+  --text-display-xl--line-height: 5.5rem;
+  --text-display-xl--letter-spacing: -2.8px;
+  --text-display-xl--font-weight: 400;
+
+  --text-display-xl-mobile: 2.35rem;
+  --text-display-xl-mobile--line-height: 2.45rem;
+  --text-display-xl-mobile--letter-spacing: -0.8px;
+  --text-display-xl-mobile--font-weight: 400;
+
+  --text-display-lg: 4rem;
+  --text-display-lg--line-height: 4rem;
+  --text-display-lg--letter-spacing: -1.6px;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-lg-mobile: 1.875rem;
+  --text-display-lg-mobile--line-height: 2rem;
+  --text-display-lg-mobile--letter-spacing: -0.6px;
+  --text-display-lg-mobile--font-weight: 400;
+
+  --text-display-md: 3rem;
+  --text-display-md--line-height: 3.125rem;
+  --text-display-md--letter-spacing: -1px;
+  --text-display-md--font-weight: 400;
+
+  --text-display-md-mobile: 1.75rem;
+  --text-display-md-mobile--line-height: 1.875rem;
+  --text-display-md-mobile--letter-spacing: -0.5px;
+  --text-display-md-mobile--font-weight: 400;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.5rem;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 400;
+
+  --text-headline-lg-mobile: 1.5rem;
+  --text-headline-lg-mobile--line-height: 1.75rem;
+  --text-headline-lg-mobile--letter-spacing: -0.3px;
+  --text-headline-lg-mobile--font-weight: 400;
+
+  --text-headline-md: 1.75rem;
+  --text-headline-md--line-height: 2.125rem;
+  --text-headline-md--letter-spacing: -0.3px;
+  --text-headline-md--font-weight: 400;
+
+  --text-headline-sm: 1.375rem;
+  --text-headline-sm--line-height: 1.75rem;
+  --text-headline-sm--letter-spacing: -0.1px;
+  --text-headline-sm--font-weight: 400;
+
+  --text-title-md: 1.125rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--letter-spacing: 0.2px;
+  --text-title-md--font-weight: 500;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.875rem;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--letter-spacing: 0.15px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.8125rem;
+  --text-body-sm--line-height: 1.25rem;
+  --text-body-sm--letter-spacing: 0.15px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 0.8125rem;
+  --text-label-lg--line-height: 1rem;
+  --text-label-lg--letter-spacing: 1.8px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 0.875rem;
+  --text-label-md--letter-spacing: 1.8px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 0.9px;
+  --text-label-sm--font-weight: 400;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1.0625rem;
+  --text-mono-sm--letter-spacing: 0.5px;
+  --text-mono-sm--font-weight: 400;
+
+  /* Transitions */
+  --transition-duration-state-change: 150ms;
+  --transition-duration-image-zoom: 700ms;
+  --transition-duration-surface-enter: 350ms;
+
+  --ease-state-change: ease-out;
+  --ease-image-zoom: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #090909;
+    color: #F2F0EB;
+    overflow-x: clip;
+  }
+
+  /* Subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #090909;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2A2A2A;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #888888;
+  }
+
+  /* Clean native search cancel hiding */
+  input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
+/* Editorial Drop Cap */
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 64px;
+  line-height: 54px;
+  padding-right: 12px;
+  padding-top: 4px;
+  color: #F2F0EB;
+}
+
+/* Editorial Scroll Reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 600ms cubic-bezier(0.2, 0, 0, 1),
+    transform 600ms cubic-bezier(0.2, 0, 0, 1);
+}
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Custom Crosshair Square Cursor */
+@media (pointer: fine) {
+  .noir-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #F2F0EB;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    transition: width 180ms ease, height 180ms ease, border-color 180ms ease, opacity 180ms ease;
+    mix-blend-mode: difference;
+  }
+  .noir-cursor.is-active {
+    width: 38px;
+    height: 38px;
+    border-color: #A52A2A;
+  }
+}
+@media (pointer: coarse) {
+  .noir-cursor {
+    display: none;
+  }
+}
+
+/* Subtle film grain overlay for darkroom plates */
+.film-grain {
+  background-image: radial-gradient(rgba(242, 240, 235, 0.04) 1px, transparent 0);
+  background-size: 4px 4px;
+}
